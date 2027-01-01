@@ -1,6 +1,8 @@
 # Machine Learning Projects
 
-Practice projects and coursework as Jupyter notebooks, grouped by topic: data analysis, regression, classification, clustering, dimensionality reduction, time series and deep learning.
+Practice projects and coursework as Jupyter notebooks, grouped by topic: data analysis, regression, classification, clustering, dimensionality reduction and time series.
+
+My Bengali deep learning projects have their own repository: [bengali-text-recognition](https://github.com/tonmoy0018/bengali-text-recognition).
 
 ## Data analysis
 
@@ -63,12 +65,6 @@ Practice projects and coursework as Jupyter notebooks, grouped by topic: data an
 | --- | --- |
 | [air-passengers-arima](time-series/air-passengers-arima) | 30-month ARIMA forecast of airline passengers |
 
-## Deep learning
-
-| Project | What it covers |
-| --- | --- |
-| [bengali-vit](deep-learning/bengali-vit) | Vision transformer fine-tuned on 119 Bengali compound character classes. The saved run covers the first 9 of 30 epochs and has no test set score. |
-
 ## Running the notebooks
 
 ```bash
@@ -76,7 +72,7 @@ pip install notebook numpy pandas matplotlib seaborn scikit-learn statsmodels
 jupyter notebook
 ```
 
-The two projects in `data-analysis` need an R kernel. `bengali-vit` was run on a Colab GPU and installs its own packages.
+The two projects in `data-analysis` need an R kernel.
 
 Start each notebook from its own folder so it can find its data. These files are not included and must be added first:
 
@@ -86,5 +82,4 @@ Start each notebook from its own folder so it can find its data. These files are
 - `iris.csv` for `data-analysis/iris-r`
 - `data.csv` (Breast Cancer Wisconsin) for `classification/svm-breast-cancer`
 - `Mall_Customers.csv` for `clustering/mall-customers`
-- `archive.zip` (RAS compound character dataset) for `deep-learning/bengali-vit`
 - `Iris - all-numbers.csv` for `from-scratch/iris-linear-regression`
