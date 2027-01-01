@@ -31,7 +31,6 @@ My Bengali deep learning projects have their own repository: [bengali-text-recog
 | [house-price-sgd](regression/house-price-sgd) | House price assignment with LinearRegression and SGDRegressor |
 | [multiple-linear-regression-sklearn](regression/multiple-linear-regression-sklearn) | LinearRegression and SGDRegressor on the small salary example |
 | [student-performance-pipelines](regression/student-performance-pipelines) | Student performance with preprocessing pipelines |
-| [student-marks-errors](regression/student-marks-errors) | Another saved run of the student performance notebook |
 
 ## Classification
 
@@ -77,7 +76,7 @@ The two projects in `data-analysis` need an R kernel.
 Start each notebook from its own folder so it can find its data. These files are not included and must be added first:
 
 - `house_price_regression_dataset.csv` for `regression/house-price-sgd`
-- `bangladesh_student_performance_updated.csv` for `regression/student-performance-pipelines` and `regression/student-marks-errors`
+- `bangladesh_student_performance_updated.csv` for `regression/student-performance-pipelines`
 - `StudentsPerformance.csv` for `from-scratch/student-performance-gradient-descent`
 - `iris.csv` for `data-analysis/iris-r`
 - `data.csv` (Breast Cancer Wisconsin) for `classification/svm-breast-cancer`
