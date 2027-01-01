@@ -9,7 +9,7 @@ Practice projects and coursework as Jupyter notebooks, grouped by topic: data an
 | [iris-r](data-analysis/iris-r) | Summary statistics and correlation on Iris, in R |
 | [titanic-r](data-analysis/titanic-r) | Cleaning, charts, hypothesis tests and logistic regression on Titanic, in R |
 
-## From scratch (no scikit-learn)
+## From scratch
 
 | Project | What it covers |
 | --- | --- |
@@ -17,6 +17,8 @@ Practice projects and coursework as Jupyter notebooks, grouped by topic: data an
 | [house-price-gradient-descent](from-scratch/house-price-gradient-descent) | Gradient descent predicting house price from area |
 | [multiple-linear-regression](from-scratch/multiple-linear-regression) | Multiple linear regression on a small salary example |
 | [student-performance-gradient-descent](from-scratch/student-performance-gradient-descent) | Gradient descent predicting math score from reading score |
+| [iris-linear-regression](from-scratch/iris-linear-regression) | Petal width from petal length, with scikit-learn and with gradient descent from scratch |
+| [neural-network-backpropagation](from-scratch/neural-network-backpropagation) | A tiny neural network trained by hand-written backpropagation |
 | [sigmoid-function](from-scratch/sigmoid-function) | The sigmoid function, plotted |
 
 ## Regression
@@ -85,3 +87,4 @@ Start each notebook from its own folder so it can find its data. These files are
 - `data.csv` (Breast Cancer Wisconsin) for `classification/svm-breast-cancer`
 - `Mall_Customers.csv` for `clustering/mall-customers`
 - `archive.zip` (RAS compound character dataset) for `deep-learning/bengali-vit`
+- `Iris - all-numbers.csv` for `from-scratch/iris-linear-regression`
