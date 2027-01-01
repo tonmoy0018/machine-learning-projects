@@ -2,7 +2,7 @@
 
 Practice projects and coursework as Jupyter notebooks, grouped by topic: data analysis, regression, classification, clustering, dimensionality reduction and time series.
 
-My Bengali deep learning projects have their own repository: [bengali-text-recognition](https://github.com/tonmoy0018/bengali-text-recognition).
+My Bengali deep learning project has its own repository: [bengali-character-recognition](https://github.com/tonmoy0018/bengali-character-recognition).
 
 ## Data analysis
 
